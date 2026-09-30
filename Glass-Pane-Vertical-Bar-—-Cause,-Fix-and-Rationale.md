@@ -170,7 +170,7 @@ Controlled-variable experiments, single variable = the arm west UV.
 | group | setup | result |
 |---|---|---|
 | A | west face reverted to CatFrame core values (`[16,0,9,16]` / `[7,0,0,16]`), cullface and down unchanged | **the bar comes back** ⇒ the west UV is the cause |
-| B | all external resource packs disabled, only the built-in CatFrameCompat 0.0.4 jar | **correct** ⇒ the mod jar's `assets/minecraft/models/block` does override CatFrame core's same-named templates |
+| B | all external resource packs disabled, only the built-in CatFrameCompat 0.0.4 jar | **correct** ⇒ the mod jar's `builtin_packs/glass_pane_fix/assets/minecraft/models/block` does override CatFrame core's same-named templates |
 
 Build: `gradlew build` succeeds and the 0.0.4 jars contain both templates.
 
