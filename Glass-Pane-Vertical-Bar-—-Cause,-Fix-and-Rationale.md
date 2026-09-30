@@ -1,6 +1,5 @@
 Status: fixed on the template side, built into CatFrameCompat 0.0.4
 Scope: `minecraft:glass_pane` rendered through the CatFrame VMM pipeline with RPMCP CTM active
-Predecessor: `tmps/MCPatcher式CTM资源包兼容-调研与实施方案.md` (§5.6 lists two routes; this document closes out route 1)
 
 ---
 
