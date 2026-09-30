@@ -1,5 +1,5 @@
 Status: living document, written against the CatFrame 0.9.4 API surface (the version that introduced `uvOverride`)    
-Audience: mod authors who want to change how CatFrame's VMM pipeline renders quads — and maintainers of CatFrameCompat's bridges    
+Audience: mod authors who want to change how CatFrame's VMM pipeline renders quads — and future maintainers of CatFrameCompat's bridges    
 Case studies: `RPNaturalExtension` (RPMCP Natural Textures → `uvOverride`), `RPCTMRenderExtension` / `CTMRenderExtension` (CTM → `iconOverride`)
 Sources of truth: [CatFrame v0.9.4](https://github.com/song682/CatFrame/releases/tag/v0.9.4), [Right-Proper-MCPatcher](https://github.com/vfx-dev/Right-Proper-MCPatcher), and the live sources under `src/main/java/decok/dfcdvadstf/catframe/compact`     
 
