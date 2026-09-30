@@ -16,7 +16,7 @@ pane renderer (`GlassPaneRenderer` / `PaneRenderHelper`) does not show it.
 
 ## 2. Current state (what the fix is)
 
-CatFrameCompat now ships two templates that shadow CatFrame core's templates of the same name
+CatFrameCompat now ships a resource pack containing two templates that shadow CatFrame core's templates of the same name
 inside the mod jar:
 
 `src/main/resources/assets/minecraft/models/block/template_glass_pane_side.json`
